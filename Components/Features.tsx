@@ -1,13 +1,7 @@
 "use client";
 import { TiLocationArrow } from "react-icons/ti";
 
-import {
-  ButtonHTMLAttributes,
-  MouseEvent,
-  ReactNode,
-  useRef,
-  useState,
-} from "react";
+import { MouseEvent, ReactNode, useRef, useState } from "react";
 
 interface IProps {
   src?: string;
@@ -15,19 +9,7 @@ interface IProps {
   description?: string;
   isComingSoon?: boolean;
 }
-interface IBtn extends ButtonHTMLAttributes<HTMLButtonElement> {
-  children: ReactNode;
-}
-const BentoBtn = ({ children, ...rest }: IBtn) => {
-  return (
-    <button
-      {...rest}
-      className="border bg-black text-blue-50 p-3 absolute z-10 rounded-xl"
-    >
-      {children}
-    </button>
-  );
-};
+
 const BentoCard = ({
   src,
   description,
